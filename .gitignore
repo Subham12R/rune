@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Node / OpenTUI (src/tui)
+node_modules/
+dist/
+*.tsbuildinfo
+bun.lockb.bak
+
+# Env and secrets
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/settings.json
+
+# Eval results are evidence for README/Progress links. Keep them committed.
+!backend/evals/results/
